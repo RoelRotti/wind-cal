@@ -4,48 +4,49 @@ PRODID:-//wind-cal//Wind Forecast Calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Wijk aan Zee Wind
 BEGIN:VEVENT
-SUMMARY:💨\n1️⃣7️⃣\n4️⃣0️⃣\nSSW ↗️\n🌧️\n7°C / 
+SUMMARY:💨\n1️⃣7️⃣\n3️⃣1️⃣\nSSW ↗️\n☁️\n7°C / 
  🌊8°C
-DTSTART:20261130T220000Z
-DTEND:20261202T150000Z
-DTSTAMP:20261129T173743Z
-UID:windcal-1120682-20261130T220000Z@wind-cal.local
+DTSTART:20261130T200000Z
+DTEND:20261202T180000Z
+DTSTAMP:20261129T235542Z
+UID:windcal-1120682-20261130T200000Z@wind-cal.local
 SEQUENCE:0
-DESCRIPTION:7.0mm rain expected\, 97% cloud cover\, 7°C\, sea 8°C. Model
- : HARM-NL 2 km\, GFS 13 km. Generated 2026-11-29 17:37 UTC by wind-cal. Fo
- recasts change — re-checked hourly. https://www.windguru.cz/1120682
+DESCRIPTION:no significant rain expected\, 99% cloud cover\, 7°C\, sea 8
+ °C. Model: HARM-NL 2 km\, GFS 13 km. Generated 2026-11-29 23:55 UTC by wi
+ nd-cal. Forecasts change — re-checked hourly. https://www.windguru.cz/11
+ 20682
 LOCATION:Wijk aan Zee\, NL
 STATUS:CONFIRMED
-X-WINDCAL-AVG-KT:17.4
-X-WINDCAL-CLOUD-PCT:97.4
+X-WINDCAL-AVG-KT:16.9
+X-WINDCAL-CLOUD-PCT:99.2
 X-WINDCAL-DIRECTION:SSW ↗️
-X-WINDCAL-GUST-KT:40.0
+X-WINDCAL-GUST-KT:31.0
 X-WINDCAL-MODEL:HARM-NL 2 km, GFS 13 km
-X-WINDCAL-RAIN-MM:7.0
+X-WINDCAL-RAIN-MM:0.0
 X-WINDCAL-SEA-TEMP-C:8
 X-WINDCAL-TEMP-C:7
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:💨\n1️⃣5️⃣\n2️⃣3️⃣\nNNW ↘️\n🌧️\n9°C / 
+SUMMARY:💨\n1️⃣6️⃣\n2️⃣0️⃣\nSSW ↗️\n☁️\n8°C / 
  🌊8°C
-DTSTART:20261202T170000Z
-DTEND:20261203T000000Z
-DTSTAMP:20261129T173743Z
-UID:windcal-1120682-20261202T170000Z@wind-cal.local
+DTSTART:20261209T090000Z
+DTEND:20261209T150000Z
+DTSTAMP:20261129T235542Z
+UID:windcal-1120682-20261209T090000Z@wind-cal.local
 SEQUENCE:0
-DESCRIPTION:3.0mm rain expected\, 92% cloud cover\, 9°C\, sea 8°C. Model
- : GFS 13 km. Generated 2026-11-29 17:37 UTC by wind-cal. Forecasts change 
- — re-checked hourly. https://www.windguru.cz/1120682
+DESCRIPTION:no significant rain expected\, 100% cloud cover\, 8°C\, sea 8
+ °C. Model: GFS 13 km. Generated 2026-11-29 23:55 UTC by wind-cal. Forecas
+ ts change — re-checked hourly. https://www.windguru.cz/1120682
 LOCATION:Wijk aan Zee\, NL
 STATUS:CONFIRMED
-X-WINDCAL-AVG-KT:15.3
-X-WINDCAL-CLOUD-PCT:92.3
-X-WINDCAL-DIRECTION:NNW ↘️
-X-WINDCAL-GUST-KT:23.0
+X-WINDCAL-AVG-KT:15.5
+X-WINDCAL-CLOUD-PCT:100.0
+X-WINDCAL-DIRECTION:SSW ↗️
+X-WINDCAL-GUST-KT:20.0
 X-WINDCAL-MODEL:GFS 13 km
-X-WINDCAL-RAIN-MM:3.0
+X-WINDCAL-RAIN-MM:0.0
 X-WINDCAL-SEA-TEMP-C:8
-X-WINDCAL-TEMP-C:9
+X-WINDCAL-TEMP-C:8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:💨💨\n2️⃣2️⃣\n4️⃣3️⃣\nSW ↗️\n🌧️\n8°C
