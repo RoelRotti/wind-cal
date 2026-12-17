@@ -1,9 +1,11 @@
 {
-  "error_message": "failed to fetch forecast for spot 1120682, model gfs: <urlopen error timed out>",
+  "error_message": null,
   "fallback_model": "gfs",
-  "last_run_at_utc": "2026-12-17T02:10:49.625326+00:00",
-  "last_run_status": "scrape_failed",
-  "last_success_at_utc": "2026-12-16T21:37:45.445899+00:00",
+  "ics_changed": true,
+  "last_run_at_utc": "2026-12-17T09:33:12.669063+00:00",
+  "last_run_status": "ok",
+  "last_success_at_utc": "2026-12-17T09:33:12.669063+00:00",
   "primary_model": "harmnl",
+  "qualifying_timeslots_count": 4,
   "spot_id": 1120682
 }
